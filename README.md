@@ -1,8 +1,9 @@
 # Sales Database Analysis using SQL (MySQL)
 
-![Dashboard](SQL_Project_Dashboard.png)
-
 An e-commerce database analysed with SQL (MySQL) to answer business questions about revenue, products, customers and cities.
+
+<img width="1760" height="1100" alt="SQL_Project_Dashboard (2)" src="https://github.com/user-attachments/assets/535d7b05-7fe8-4d8c-9b5b-57c1d350af1e" />
+
 
 ## Database (5 tables)
 
@@ -57,7 +58,3 @@ Based on Delivered orders:
 6. **Card payments have the highest average order value** (Rs 4,772), while UPI has the most orders (746).
 7. **November 2025 had the highest cancellation rate** (12%).
 
-## Project structure
-
-- `Sales_Database_Analysis.sql` - database, data and all 17 queries
-- `SQL_Project_Dashboard.png` - summary dashboard
